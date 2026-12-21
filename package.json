@@ -1,0 +1,10 @@
+{
+  "name": "test-aumatic-flow",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Repo de práctica para probar el flujo de una HU de punta a punta",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
